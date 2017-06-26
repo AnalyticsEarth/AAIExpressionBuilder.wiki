@@ -1,6 +1,6 @@
 The AAI Advanced Analytics Expression Builder is a Qlik Sense extension used to create advanced analytics expressions as master items and wrap these in to a prebuilt visualisation. These visualisations use native chart types and can be edited either as a master item or un-linked and customised.
 
-## How To Get Started?
+## How to get started?
 1. Install the extension through the Qlik Sense QMC.
 1. Create an application with the data to support your visualisation
 1. Drag the extension onto a sheet
