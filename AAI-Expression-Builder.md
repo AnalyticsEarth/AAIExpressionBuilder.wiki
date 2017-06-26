@@ -15,3 +15,8 @@ The AAI Advanced Analytics Expression Builder is a Qlik Sense extension used to 
 1. Click "Create Master Items"
 1. Click "Close"
 1. Access the master items through the standard Qlik Sense interface
+
+## Cleanup
+Because the extension is only required for application development, it should be deleted from the sheet after the visualisations have been generated. There is no dependency between the visulizations and extension after they are generated.
+
+This way the space on your sheet can be used for important insight.
