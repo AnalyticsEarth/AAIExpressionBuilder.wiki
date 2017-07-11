@@ -56,6 +56,14 @@
             }
           ]
         }
+      ],
+      "variables":[
+        {
+           "id":"0",
+           "name":"Number of Clusters",
+           "description":"The number of clusters used",
+           "definition":"4"
+        }
       ]
     }
 
@@ -66,6 +74,7 @@
 * parameters
 * templates
 * viz
+* variables
 
 ## Level 2 - Parameters
 Each parameter in the parameters array can contain the following possible entries:
@@ -88,7 +97,16 @@ Each parameter in the parameters array can contain the following possible entrie
     * The name for the parameter when displayed in the UI
 * **hint** - _optional_
     * Text to display on screen to aid with the completion of this parameter
+* **array**
+    * Whether or not the input parameter should be displayed as a multi entry. When true the + icon will be available to add additional components
+* **arrayItemDefaults**
+    * A dictionary of default values which should be applied when a new field parameter is added
+* **scriptisformula**
+    * Whether the parameter is used to define a R formula such as the ones used in regression functions
 
 ## Level 2 - Templates
 
-## Level 2 - Visualisations
+
+## Level 2 - Visualizations
+
+## Level 2 - Variables
